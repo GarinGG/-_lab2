@@ -1,0 +1,15 @@
+﻿C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba2\Nazarenko_ISP-233_Laba2\bin\Debug\net8.0\Nazarenko_ISP-233_Laba2.exe
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba2\Nazarenko_ISP-233_Laba2\bin\Debug\net8.0\Nazarenko_ISP-233_Laba2.deps.json
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba2\Nazarenko_ISP-233_Laba2\bin\Debug\net8.0\Nazarenko_ISP-233_Laba2.runtimeconfig.json
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba2\Nazarenko_ISP-233_Laba2\bin\Debug\net8.0\Nazarenko_ISP-233_Laba2.dll
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba2\Nazarenko_ISP-233_Laba2\bin\Debug\net8.0\Nazarenko_ISP-233_Laba2.pdb
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba2\Nazarenko_ISP-233_Laba2\obj\Debug\net8.0\Nazarenko_ISP-233_Laba2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba2\Nazarenko_ISP-233_Laba2\obj\Debug\net8.0\Nazarenko_ISP-233_Laba2.AssemblyInfoInputs.cache
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba2\Nazarenko_ISP-233_Laba2\obj\Debug\net8.0\Nazarenko_ISP-233_Laba2.AssemblyInfo.cs
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba2\Nazarenko_ISP-233_Laba2\obj\Debug\net8.0\Nazarenko_ISP-233_Laba2.csproj.CoreCompileInputs.cache
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba2\Nazarenko_ISP-233_Laba2\obj\Debug\net8.0\Nazarenko_ISP-233_Laba2.dll
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba2\Nazarenko_ISP-233_Laba2\obj\Debug\net8.0\refint\Nazarenko_ISP-233_Laba2.dll
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba2\Nazarenko_ISP-233_Laba2\obj\Debug\net8.0\Nazarenko_ISP-233_Laba2.pdb
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba2\Nazarenko_ISP-233_Laba2\obj\Debug\net8.0\Nazarenko_ISP-233_Laba2.genruntimeconfig.cache
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba2\Nazarenko_ISP-233_Laba2\obj\Debug\net8.0\ref\Nazarenko_ISP-233_Laba2.dll
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba2\Nazarenko_ISP-233_Laba2\obj\Debug\net8.0\Nazarenko_ISP-233_Laba2.sourcelink.json
